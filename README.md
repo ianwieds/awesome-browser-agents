@@ -65,6 +65,7 @@ A browser agent is an AI model that reads web pages and acts on them, clicking, 
 - [Amazon Nova Act](https://github.com/aws/nova-act) - AWS SDK and service for agents that complete UI workflows in a web browser.
 - [Browser Harness](https://github.com/browser-use/browser-harness) - Thin CDP harness where the agent writes the helpers it is missing as it works.
 - [Browser Use](https://github.com/browser-use/browser-use) - Python library that lets an LLM agent drive a real browser to finish tasks.
+- [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) - Guardrail that lets an agent's safe browser steps run and asks a person before steps that pay, send, delete, upload or accept terms.
 - [Browser Use Web UI](https://github.com/browser-use/web-ui) - Local web app for running Browser Use agents against your own browser.
 - [Browser4](https://github.com/platonai/Browser4) - Agent-ready browser engine with a CLI, MCP server and SQL-style page extraction.
 - [BrowserCode](https://github.com/browser-use/browsercode) - Coding agent that drives real browsers over CDP and saves scripts to reuse later.
